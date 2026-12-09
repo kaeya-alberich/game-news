@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T11:24:54+08:00",
+ "updated_at": "2026-12-10T01:42:31+08:00",
  "games": [
   {
    "id": "genshin",
@@ -62,7 +62,7 @@
  "errors": [
   "原神/B站直连: B站 API 返回 code=-352: 风控校验失败",
   "原神/B站: HTTP Error 403: Forbidden",
-  "夜幕之下/B站直连: HTTP Error 412: Precondition Failed",
+  "夜幕之下/B站直连: B站 API 返回 code=-352: 风控校验失败",
   "夜幕之下/B站: HTTP Error 403: Forbidden",
   "崩坏：星穹铁道/B站直连: B站 API 返回 code=-352: 风控校验失败",
   "崩坏：星穹铁道/B站: HTTP Error 403: Forbidden",
